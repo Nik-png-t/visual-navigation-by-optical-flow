@@ -1,0 +1,48 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+build/*
+.vscode/*
+config/*
+launch/*
+scripts/*
+sim/*
+marker_field_lander.png
+Mistakes.txt
+LICENSE
+test
+test.cpp
+test.py
+!build/grapics_X_Y
+!build/optical_flow_navigation_node
+
